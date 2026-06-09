@@ -1,1 +1,1 @@
-# mindmate-ai-chatbot
+MindCare AI
